@@ -1,0 +1,19 @@
+{
+ "source": "Google Analytics 4 (city-level aggregates)",
+ "since": "2026-11-30",
+ "updated": "2026-11-30",
+ "home": {
+  "city": "Atlanta",
+  "country": "United States",
+  "lat": 33.749,
+  "lon": -84.388
+ },
+ "totals": {
+  "users": 0,
+  "views": 0,
+  "cities": 0,
+  "countries": 0
+ },
+ "points": [],
+ "countries": []
+}
